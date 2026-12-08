@@ -20,6 +20,7 @@ expand my C++ skills.
 
 # :exclamation: Sources
 * almost all graphics and animations were made by myself - the only exception is 1st level background, which is AI-generated;
+* sound effects was made from samples and music I used you can find [here](https://www.youtube.com/watch?v=cQpHe20-FB8) and [here](https://www.youtube.com/watch?v=mbjpRDCtVeY);
 * I used SFML 3.1 and [the nlohmann/json](https://github.com/nlohmann/json) library.
 
 This project was made as my way to develop my programming skills. Because of that, it can contain bugs in gameplay or poorly optimized elements (such as polymorphism that is not yet fully utilized). I plan to fix those problems in the near future.
